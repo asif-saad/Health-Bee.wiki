@@ -5,4 +5,4 @@
 
 **Project Description**
 
-*[UML Diagram](https://github.com/asif-saad/Health-Bee/wiki/UML Diagram)
+* [UML Diagram](https://github.com/asif-saad/Health-Bee/wiki/UML-Diagram)
