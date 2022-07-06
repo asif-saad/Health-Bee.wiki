@@ -26,5 +26,6 @@ In Edit Activity page,
 
 ## About App page
 In About App page, some information about the app is displayed. 
+
 ![gitproj4](https://user-images.githubusercontent.com/103052177/177481409-c7dbb6ad-eb16-4462-b3cc-043f0b5185a4.png)
 
