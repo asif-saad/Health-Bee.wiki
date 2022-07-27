@@ -9,7 +9,7 @@ In Home page,
 * Users can click on any list item and open 'Edit Activity' page to edit or delete that particular data.
 * Users can click the dotted bar at the top-right corner to visit 'About App' page.
 
-![main](https://user-images.githubusercontent.com/103052177/181243638-c8701d1d-c78a-4e61-a773-17277df4f853.jpg)
+![main1](https://user-images.githubusercontent.com/103052177/181243997-18261614-8eb8-4523-a52d-3900ac33f06b.jpg)
 
 ## Add Activity page
 In Add Activity page,
@@ -17,7 +17,7 @@ In Add Activity page,
 * If the inserted values have wrong data type or wrong format, it pop-up a message to show error.
 * If the inserted value is valid, then clicking 'Confirm' button will lead to the Home page.
 
-![add](https://user-images.githubusercontent.com/103052177/181243675-dabe043b-feb8-4474-abca-ec53e78b5a2e.jpg)
+
 
 ## Edit Activity page
 In Edit Activity page,
