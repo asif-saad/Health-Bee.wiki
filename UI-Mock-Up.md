@@ -6,9 +6,10 @@ In Home page,
 * Users can add new entries by clicking '+' button.
 * Users can delete all entries by clicking delete-all button with a bin icon at the top right corner.
 * Users can click on any list item and open 'Edit Activity' page to edit or delete that particular data.
-* Users can click the dotted bar at the top-right corner to visit 'About App' page.
+* Users can click the icon at the top-right corner to visit 'About App' page.
 
-![main1](https://user-images.githubusercontent.com/103052177/181243997-18261614-8eb8-4523-a52d-3900ac33f06b.jpg)
+![main3](https://user-images.githubusercontent.com/103052177/181281660-537d5760-b158-4b6f-9c67-9c1e22c1600c.jpg)
+
 
 ## Add Activity page
 In Add Activity page,
@@ -30,5 +31,6 @@ In Edit Activity page,
 ## About App page
 In About App page, some information about the app is displayed. 
 
-![gitproj4](https://user-images.githubusercontent.com/103052177/177481409-c7dbb6ad-eb16-4462-b3cc-043f0b5185a4.png)
+![about2](https://user-images.githubusercontent.com/103052177/181281693-2d13fb04-9afe-4632-81d2-19da9df73bb3.jpg)
+
 
