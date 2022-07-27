@@ -17,6 +17,7 @@ In Add Activity page,
 * If the inserted values have wrong data type or wrong format, it pop-up a message to show error.
 * If the inserted value is valid, then clicking 'Confirm' button will lead to the Home page.
 
+![add1](https://user-images.githubusercontent.com/103052177/181244177-8cf28d3a-ae4d-4a81-a028-d487d9045a9c.jpg)
 
 
 ## Edit Activity page
@@ -25,7 +26,8 @@ In Edit Activity page,
 * Users can discard any edit and retain his previous values by clicking 'Cancel'.
 * Users can delete the whole data from list by clicking 'Delete'. This action will lead the user back to Home page.
 
-![edit](https://user-images.githubusercontent.com/103052177/181243693-a5285395-5cde-4217-b1ff-93efe3b54627.jpg)
+![edit1](https://user-images.githubusercontent.com/103052177/181244270-06e8d30c-457a-4cb0-ac27-d03cd91c791b.jpg)
+
 
 ## About App page
 In About App page, some information about the app is displayed. 
