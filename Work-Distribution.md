@@ -8,6 +8,8 @@
 * Contributed to designing 'About App' page.
 * Prepared Unit tests.
 * Contributed to Javadoc preparation.
+* Performed the continuous integration.
+* Performed the hosting.
 
 
 ## Bokhtiar Adil
