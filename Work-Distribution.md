@@ -2,10 +2,7 @@
 
 * Contributed to the UI Mock Up.
 * Established connection to database.
-* Designed 'Main Activity' page.
-* Designed 'Add Activity' page.
-* Designed 'Edit Activity' page.
-* Contributed to designing 'About App' page.
+* Designed the pages of the app.
 * Prepared Unit tests.
 * Contributed to Javadoc preparation.
 * Performed the continuous integration.
