@@ -1,3 +1,4 @@
-![Health Bee(3)](https://user-images.githubusercontent.com/103052177/177347439-db77dcfb-a3ff-449e-8cdd-66e5faa2f125.png)
+UML Activity diagram of Cardiac Recorder -->
 
+![Screenshot (4)](https://user-images.githubusercontent.com/103052177/181492972-7c49170c-ae2c-4fcd-ab61-1936ca4ddc54.png)
 
