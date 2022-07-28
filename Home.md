@@ -4,3 +4,5 @@ Health Bee is a record-book that keeps track of user's cardiac states. User can 
 
  # Team Members
 
+--Asif Saad
+--Bokhtiar Adil Prottoy
